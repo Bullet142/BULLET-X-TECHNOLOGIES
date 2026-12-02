@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Zenith Gallery | BULLET X TECHNOLOGIES</title>
+  <style>
+    :root {
+      --bg: #0b0d12;
+      --card: #141822;
+      --border: rgba(255, 255, 255, 0.1);
+      --accent: #ff6347;
+      --text: #eef1f6;
+      --muted: #a6b0bf;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 36px 18px;
+    }
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 36px;
+    }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+      font-size: 14px;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    h1 { margin: 0 0 8px; font-size: 30px; }
+    .meta { color: var(--muted); font-size: 14px; margin-bottom: 28px; }
+    h2 {
+      margin-top: 28px;
+      margin-bottom: 10px;
+      font-size: 20px;
+      color: #ffffff;
+      border-left: 3px solid var(--accent);
+      padding-left: 12px;
+    }
+    p, li { color: var(--muted); }
+    ul { padding-left: 22px; }
+    li { margin-bottom: 8px; }
+    code {
+      background: rgba(255, 255, 255, 0.07);
+      padding: 2px 6px;
+      border-radius: 6px;
+      color: #ffffff;
+      font-size: 0.92em;
+    }
+    .highlight-box {
+      background: rgba(255, 99, 71, 0.08);
+      border: 1px solid rgba(255, 99, 71, 0.28);
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin: 18px 0;
+      color: var(--text);
+    }
+    footer {
+      margin-top: 36px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <span><strong>BULLET X TECHNOLOGIES</strong></span>
+      <span><a href="./index.html">Home</a> &middot; <a href="./license.html">License &amp; EULA</a></span>
+    </div>
+
+    <h1>Privacy Policy</h1>
+    <div class="meta">
+      <strong>Application:</strong> Zenith Gallery (<code>com.nigelakabulletxtech.zenithgallery.bxt</code>)<br />
+      <strong>Developer / Controller:</strong> BULLET X TECHNOLOGIES<br />
+      <strong>Effective Date:</strong> December 2, 2026<br />
+      <strong>Last Updated:</strong> December 2, 2026
+    </div>
+
+    <div class="highlight-box">
+      <strong>Summary:</strong> Zenith Gallery operates as an offline, on-device media gallery, video/audio player, and encrypted private vault.
+      BULLET X TECHNOLOGIES does <strong>not</strong> collect, sell, rent, upload, or share your photos, videos, audio files, EXIF metadata, Vault PINs, or personal information with any external server or third party.
+    </div>
+
+    <h2>1. Information We Do Not Collect</h2>
+    <p>
+      Zenith Gallery is engineered with a local-first architecture. We do not operate user accounts, cloud storage, remote analytics SDKs, advertising networks, or tracking cookies. Specifically, we do <strong>not</strong> collect or transmit:
+    </p>
+    <ul>
+      <li>Personal identifiers (such as your name, email address, phone number, or account credentials) unless you voluntarily email us for support.</li>
+      <li>Your photos, videos, extracted audio clips, thumbnails, albums, or files stored in the Vault.</li>
+      <li>EXIF metadata (including camera specifications or GPS coordinates embedded in your existing photos).</li>
+      <li>Device advertising IDs, precise background location history, or cross-app usage profiles.</li>
+    </ul>
+
+    <h2>2. Device Permissions &amp; Why We Request Them</h2>
+    <p>
+      Zenith Gallery requests only the Android permissions strictly necessary to perform its core media-management functions. All permission-protected data stays locally on your device:
+    </p>
+    <ul>
+      <li>
+        <strong>Photos &amp; Videos Storage Access (<code>READ_MEDIA_IMAGES</code>, <code>READ_MEDIA_VIDEO</code> on Android 13+; <code>READ_EXTERNAL_STORAGE</code> on Android 12 and below):</strong>
+        Required for the core functionality of the app to scan, display, search, sort, organize into albums, edit, trim, extract audio from, and move your local photos and videos into your private encrypted Vault.
+      </li>
+      <li>
+        <strong>Notifications (<code>POST_NOTIFICATIONS</code> on Android 13+):</strong>
+        Used solely to notify you on-device when new local photos or videos are detected in your gallery (when you enable media-sensing alerts) and to provide media playback controls for the Zenith Soundroom audio player. You may disable this permission at any time in Android Settings or inside the app.
+      </li>
+      <li>
+        <strong>Foreground Media Playback &amp; Wake Lock (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>, <code>WAKE_LOCK</code>):</strong>
+        Used solely to keep Zenith Soundroom audio playback active when the screen is off or when you switch apps.
+      </li>
+      <li>
+        <strong>Network State &amp; Internet Access (<code>ACCESS_NETWORK_STATE</code>, <code>INTERNET</code>):</strong>
+        Used solely to monitor local network connectivity status and to load user-selected media streams over HTTPS if you choose to open a remote media link. No telemetry or personal data is transmitted by the app.
+      </li>
+    </ul>
+
+    <h2>3. On-Device Data Storage, Encryption &amp; Vault Security</h2>
+    <ul>
+      <li><strong>Local Database:</strong> Media catalog metadata (titles, local URIs, album tags, favorites, trash state, and playback durations) is stored strictly on your device in a private local database.</li>
+      <li><strong>Encrypted Vault:</strong> Files you move into the Zenith Vault are encrypted locally using Android Keystore hardware-backed AES-256-GCM encryption and stored inside the app's private <code>.vault</code> directory with a <code>.nomedia</code> marker to prevent external media scanners from indexing them.</li>
+      <li><strong>Vault Credentials:</strong> Your Vault PIN, Decoy PIN, and recovery answer are stored locally as one-way SHA-256 cryptographic hashes—never in plain text.</li>
+      <li><strong>Backup Exclusion:</strong> Automatic cloud backups and device-to-device transfers are disabled (<code>android:allowBackup="false"</code>) with explicit exclusion rules so encrypted Vault contents and local databases are not copied to external cloud backups.</li>
+      <li><strong>Temporary Decryption Cache:</strong> When viewing Vault items, temporary decrypted files are placed strictly in app-private cache and wiped automatically when the Vault is locked.</li>
+    </ul>
+
+    <h2>4. Data Retention &amp; Deletion</h2>
+    <p>
+      Because all data resides exclusively on your device, you retain full control at all times:
+    </p>
+    <ul>
+      <li>Items moved to the in-app Trash can be restored or permanently purged at your discretion.</li>
+      <li>Uninstalling Zenith Gallery or clearing App Storage in Android Settings permanently deletes the app's private database, preferences, and any files currently stored inside the private Vault directory.</li>
+    </ul>
+
+    <h2>5. Third-Party Services &amp; Links</h2>
+    <p>
+      Zenith Gallery does not integrate third-party advertising SDKs, analytics trackers, or cloud AI services. If you use Android's system Share sheet to share a photo, video, or audio file with another application, that transfer is governed by the receiving application's privacy policy.
+    </p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>
+      Zenith Gallery does not knowingly collect personal information from anyone, including children under the age of 13 (or the applicable age of digital consent in your jurisdiction). Because the app operates offline without account registration or data collection, no personal data from children is collected or processed on external servers.
+    </p>
+
+    <h2>7. International Privacy Rights (GDPR, CCPA &amp; Local Laws)</h2>
+    <p>
+      Depending on your jurisdiction (such as the European Economic Area under GDPR, the UK, California under CCPA/CPRA, or Kenya under the Data Protection Act), you have rights regarding access, correction, deletion, and portability of personal data. Because BULLET X TECHNOLOGIES collects and holds zero personal data on remote servers, you can exercise full control directly on your device through the app's Trash, Unvault, and Uninstall features. If you contact us via email for support, we will use your email address solely to respond to your inquiry and will delete it upon request.
+    </p>
+
+    <h2>8. Changes to This Privacy Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time to reflect app updates or legal requirements. Any updated version will be posted on this page with an updated "Last Updated" date. Continued use of Zenith Gallery after changes are posted constitutes acceptance of the revised policy.
+    </p>
+
+    <h2>9. Contact Us</h2>
+    <p>
+      If you have any questions, privacy requests, or concerns regarding this Privacy Policy or Zenith Gallery, please contact:
+    </p>
+    <p>
+      <strong>BULLET X TECHNOLOGIES</strong><br />
+      Email: <a href="mailto:bullettechnologiesadvanced@gmail.com">bullettechnologiesadvanced@gmail.com</a>
+    </p>
+
+    <footer>
+      &copy; 2026 BULLET X TECHNOLOGIES. All rights reserved. &middot;
+      <a href="./license.html">View End User License Agreement</a>
+    </footer>
+  </div>
+</body>
+</html>
